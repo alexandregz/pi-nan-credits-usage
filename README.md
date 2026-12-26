@@ -86,11 +86,28 @@ node --test test_nan_credits_usage.ts
 - Python 3.10+ and the `cryptography` package for `nan_usage.py`
 - Node 22.5+ (for `node:sqlite`) to run the Pi extension
 
+## xbar plugin (macOS menu bar)
+
+`nan_usage_xbar.py` is an [xbar](https://xbarapp.com) plugin: the menu bar
+shows the icon and `69.7 credits (exp. 2027-06-08)` and clicking it lists
+balance, expiry, usage per model, cache savings and an Open Dashboard link.
+
+![xbar plugin in the macOS menu bar](xbar.png)
+
+```bash
+ln -s "$PWD/nan_usage_xbar.py" \
+      "$HOME/Library/Application Support/xbar/plugins/nan_usage_xbar.1m.py"
+```
+
+The `1m` in the filename sets the refresh interval (xbar requires an interval
+suffix); `--json` prints the raw API payload.
+
 ## Files
 
 - `index.ts` — Pi extension entry (`pi.extensions: ["./index.ts"]`): status
   line, `/nan-credits` command, 30 s polling.
 - `nan_usage.py` — standalone Python CLI with the same logic.
+- `nan_usage_xbar.py` — xbar plugin for the macOS menu bar.
 - `test_nan_credits_usage.ts`, `test_nan_usage.py` — tests.
 
 ## Notes

@@ -16,7 +16,8 @@
   "files": [
     "index.ts",
     "README.md",
-    "LICENSE"
+    "LICENSE",
+    "xbar.png"
   ],
   "engines": {
     "node": ">=22.5"
