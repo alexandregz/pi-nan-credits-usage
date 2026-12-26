@@ -1,0 +1,35 @@
+{
+  "name": "pi-nan-credits-usage",
+  "version": "0.1.1",
+  "description": "Pi extension that shows nan.builders credit usage live in the TUI using the Chrome session cookie",
+  "license": "MIT",
+  "type": "module",
+  "keywords": [
+    "pi",
+    "pi-coding-agent",
+    "pi-package",
+    "pi-extension",
+    "nan",
+    "nan.builders",
+    "credits"
+  ],
+  "files": [
+    "index.ts",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=22.5"
+  },
+  "scripts": {
+    "test": "node --test test_nan_credits_usage.ts"
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*"
+  },
+  "pi": {
+    "extensions": [
+      "./index.ts"
+    ]
+  }
+}
